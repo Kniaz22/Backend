@@ -1,0 +1,13 @@
+{
+  "name": "lab4-sqlite-restaurants",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №4, средний уровень, вариант 14",
+  "main": "db.js",
+  "scripts": {
+    "start": "node db.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1"
+  },
+  "type": "commonjs"
+}
